@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ShopSmart</title>
+  <link rel="stylesheet" href="style.min.css" />
+</head>
+<body>
+  <header>
+    <h1>ShopSmart</h1>
+    <nav>
+      <select id="categoryFilter">
+        <option value="all">All</option>
+        <option value="electronics">Electronics</option>
+        <option value="fashion">Fashion</option>
+      </select>
+      <select id="sortOption">
+        <option value="rating">Sort by Rating</option>
+        <option value="price">Sort by Price</option>
+      </select>
+    </nav>
+  </header>
+
+  <main id="productContainer"></main>
+
+  <footer>
+    <p>&copy; 2025 ShopSmart</p>
+  </footer>
+
+  <script src="script.min.js" defer></script>
+</body>
+</html>
